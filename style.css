@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(181, 249, 249);    
+}
+form{
+    background-color: rgba(255, 255, 255, 0.916);
+    width: 400px;
+    height: 500px;
+    margin: auto;
+    margin-top: 100px;
+    font-family: Arial;
+    padding: 20px;
+    border-radius: 10px;
+}
+input{
+    width: 75%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(194, 69, 69, 0.326);
+}
+button{
+    width: 20%;
+    padding: 10px;
+    background-color: rgb(234, 234, 239);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+text-align: center;
+
+}
+h2{
+    text-align: center;
+    color: rgba(19, 19, 21, 0.936);
+    font-family: Arial;}
+    select{
+        width: 55%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid rgba(194, 69, 69, 0.326);
+    }
+    option{
+        padding: 10px;
+        border-radius: 5px;
+    }

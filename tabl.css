@@ -1,0 +1,15 @@
+body{
+    background-color: rgba(202, 188, 188, 0.301);
+    font-family: Arial;
+}
+table{
+    width: 50%;
+    height: 50%;
+    margin: auto;
+    margin-top: 25px;
+    color:black;
+}
+th{
+    background-color: rgba(3, 3, 6, 0.756);
+    color: white;
+}
